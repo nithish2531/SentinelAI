@@ -1,4 +1,4 @@
-# SentinelAI — AI-Assisted SOC Monitoring & Analyst Copilot
+# SentinelAI — AI-Assisted SOC Monitoring and Investigation Platform
 
 Release 2.2.1 — enriched Defender evidence + full lab setup
 
