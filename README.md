@@ -40,7 +40,7 @@ Prerequisites: Git and Python 3.11+ (3.11 is the original lab version; 3.12 is u
 If you downloaded the ZIP, extract it and open a terminal in the folder containing `main.py`. If using GitHub, copy the repository's actual HTTPS clone URL and replace the example:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SentinelAI.git
+git clone https://github.com/nithish2531/SentinelAI.git
 cd SentinelAI
 ```
 
@@ -97,7 +97,7 @@ Use the vendor Compose baseline or the included `infrastructure/netalertx-compos
 This example runs SentinelAI on an analyst workstation and Wazuh/NetAlertX on one Ubuntu server. Replace the example account and address with your own. From the analyst workstation open a terminal:
 
 ```bash
-ssh -N -o ExitOnForwardFailure=yes -L 127.0.0.1:9200:127.0.0.1:9200 -L 127.0.0.1:20212:127.0.0.1:20212 socadmin@192.168.1.50
+ssh -N -o ExitOnForwardFailure=yes -L 127.0.0.1:9200:127.0.0.1:9200 -L 127.0.0.1:20212:127.0.0.1:20212 socadmin@xxx.xxx.x.xx
 ```
 
 Keep it running. It forwards the local ports to services on the server without publishing the indexer or API on the Internet. If services are on different servers, create separate tunnels to each. If SentinelAI is installed on the same Linux server as both services, loopback URLs work directly and tunnels are unnecessary. The original lab used two independent tunnels.
