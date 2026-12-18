@@ -1,0 +1,200 @@
+[
+  {
+    "minutes_ago": 0,
+    "endpoint": "demo-win",
+    "rule_id": "62123",
+    "severity": 12,
+    "description": "Windows Defender antimalware detection (synthetic EICAR example)",
+    "mitre": {},
+    "defender": {
+      "event_id": "1116",
+      "threat_name": "Virus:DOS/EICAR_Test_File",
+      "file_path": "file:_C:\\Users\\Demo\\Desktop\\eicar-test.txt",
+      "process_name": "C:\\Windows\\notepad.exe",
+      "defender_severity": "Severe",
+      "detection_source": "Real-Time Protection"
+    }
+  },
+  {
+    "minutes_ago": 1,
+    "endpoint": "demo-linux",
+    "rule_id": "5401",
+    "severity": 5,
+    "description": "Failed attempt to run sudo",
+    "mitre": {
+      "id": [
+        "T1548.003"
+      ]
+    }
+  },
+  {
+    "minutes_ago": 2,
+    "endpoint": "demo-linux",
+    "rule_id": "5503",
+    "severity": 5,
+    "description": "PAM user login failed",
+    "mitre": {
+      "id": [
+        "T1110.001"
+      ]
+    }
+  },
+  {
+    "minutes_ago": 8,
+    "endpoint": "demo-linux",
+    "rule_id": "19011",
+    "severity": 9,
+    "description": "SCA security configuration changed from passed to failed",
+    "mitre": {
+      "id": []
+    }
+  },
+  {
+    "minutes_ago": 11,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed",
+    "mitre": {
+      "id": []
+    }
+  },
+  {
+    "minutes_ago": 15,
+    "endpoint": "demo-linux",
+    "rule_id": "2902",
+    "severity": 7,
+    "description": "New Debian package installed",
+    "mitre": {
+      "id": []
+    }
+  },
+  {
+    "minutes_ago": 18,
+    "endpoint": "demo-linux",
+    "rule_id": "5402",
+    "severity": 3,
+    "description": "Successful sudo execution",
+    "mitre": {
+      "id": [
+        "T1548.003"
+      ]
+    }
+  },
+  {
+    "minutes_ago": 21,
+    "endpoint": "demo-linux",
+    "rule_id": "5501",
+    "severity": 3,
+    "description": "PAM login session opened",
+    "mitre": {
+      "id": []
+    }
+  },
+  {
+    "minutes_ago": 25,
+    "endpoint": "demo-win",
+    "rule_id": "60118",
+    "severity": 3,
+    "description": "Windows workstation logon success",
+    "mitre": {
+      "id": []
+    }
+  },
+  {
+    "minutes_ago": 35,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  },
+  {
+    "minutes_ago": 39,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  },
+  {
+    "minutes_ago": 43,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  },
+  {
+    "minutes_ago": 47,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  },
+  {
+    "minutes_ago": 51,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  },
+  {
+    "minutes_ago": 55,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  },
+  {
+    "minutes_ago": 59,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  },
+  {
+    "minutes_ago": 63,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  },
+  {
+    "minutes_ago": 67,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  },
+  {
+    "minutes_ago": 71,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  },
+  {
+    "minutes_ago": 75,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  },
+  {
+    "minutes_ago": 79,
+    "endpoint": "demo-win",
+    "rule_id": "19007",
+    "severity": 7,
+    "description": "SCA check failed (synthetic)",
+    "mitre": {}
+  }
+]
