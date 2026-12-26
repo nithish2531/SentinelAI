@@ -1,0 +1,6 @@
+# Compatible version ranges; exact versions on the original lab were not captured.
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+requests>=2.32,<3
+python-dotenv>=1.0,<2
+google-genai>=1.0,<3

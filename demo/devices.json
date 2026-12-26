@@ -1,0 +1,30 @@
+[
+  {
+    "name": "demo-linux",
+    "ip": "192.0.2.10",
+    "type": "Server",
+    "status": "Online",
+    "vendor": "Synthetic"
+  },
+  {
+    "name": "demo-win",
+    "ip": "192.0.2.20",
+    "type": "Workstation",
+    "status": "Online",
+    "vendor": "Synthetic"
+  },
+  {
+    "name": "demo-gateway",
+    "ip": "192.0.2.1",
+    "type": "Gateway",
+    "status": "Online",
+    "vendor": "Synthetic"
+  },
+  {
+    "name": "demo-device",
+    "ip": "192.0.2.30",
+    "type": "Device",
+    "status": "Offline",
+    "vendor": "Synthetic"
+  }
+]
