@@ -238,4 +238,4 @@ See [troubleshooting](docs/troubleshooting.md) for unavailable data sources, TLS
 
 ## Credits & license
 
-Project: SentinelAI, Nithish. Wazuh, NetAlertX, Grafana, Google Gemini, Docker and the Python packages are independent third-party projects; their trademarks and licenses remain their own. This repository is not affiliated with those organizations. The original project code in this package is offered under MIT (see LICENSE).
+Project: SentinelAI, Nithish Yendluri. Wazuh, NetAlertX, Grafana, Google Gemini, Docker and the Python packages are independent third-party projects; their trademarks and licenses remain their own. This repository is not affiliated with those organizations. The original project code in this package is offered under MIT (see LICENSE).
